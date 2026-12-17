@@ -1,0 +1,13 @@
+{
+  "seed": 1,
+  "mode": "joint",
+  "feature_order": "perm2",
+  "class_weights_applied": false,
+  "best_epoch": 7,
+  "epochs_run": 17,
+  "best_criterion": 0.7180281822342531,
+  "criterion": "val_macro_f1",
+  "train_seconds": 5205.646283864975,
+  "n_train_samples": 1611160,
+  "parameters": 720910
+}

@@ -1,4 +1,4 @@
-"""Leakage-safe preprocessing for network flow datasets."""
+"""Preprocessing for network flow datasets. Statistics come from the training partition."""
 
 from pathlib import Path
 import json

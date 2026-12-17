@@ -1,0 +1,13 @@
+{
+  "seed": 2,
+  "mode": "ae_only",
+  "feature_order": "orig",
+  "class_weights_applied": false,
+  "best_epoch": 41,
+  "epochs_run": 50,
+  "best_criterion": 0.0014336452586576343,
+  "criterion": "val_benign_mse",
+  "train_seconds": 8299.038221120834,
+  "n_train_samples": 1467539,
+  "parameters": 720910
+}

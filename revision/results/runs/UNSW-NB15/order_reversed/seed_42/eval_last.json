@@ -1,0 +1,717 @@
+{
+ "run_dir": "revision\\runs\\UNSW-NB15\\order_reversed\\seed_42",
+ "dataset": "UNSW-NB15",
+ "holdout": [
+  "Worms",
+  "Shellcode"
+ ],
+ "mode": "joint",
+ "checkpoint_epoch": 19,
+ "class_weights_applied": false,
+ "known_class_metrics": {
+  "accuracy": 0.7956388613042039,
+  "balanced_accuracy": 0.5086117831390103,
+  "weighted_f1": 0.783174816335758,
+  "macro_f1": 0.5244759818150742,
+  "mcc": 0.6858857547725214
+ },
+ "n_known_classes": 8,
+ "n_test_known": 24168,
+ "zeroday": {
+  "reconstruction": {
+   "Worms": {
+    "test_only": {
+     "auroc": 0.9472991678979703,
+     "ci_low": 0.915914526492114,
+     "ci_high": 0.9786838093038266,
+     "n_pos": 25,
+     "n_neg": 12859
+    },
+    "extended": {
+     "auroc": 0.9251977328764931,
+     "ci_low": 0.8979221132800635,
+     "ci_high": 0.9524733524729226,
+     "n_pos": 51,
+     "n_neg": 12859
+    },
+    "extended_vs_known": {
+     "auroc": 0.739342170168299,
+     "ci_low": 0.6945522815074826,
+     "ci_high": 0.7841320588291153,
+     "n_pos": 51,
+     "n_neg": 24168
+    },
+    "extended_bootstrap": {
+     "auroc": 0.9251977328764931,
+     "ci_low": 0.8981974934775218,
+     "ci_high": 0.9505772259911042
+    },
+    "sweep_extended": {
+     "0.001": {
+      "threshold": 1.2399492263793945,
+      "actual_fpr": 0.0007776654483241309,
+      "detection_rate": 0.13725490196078433,
+      "precision_at_base_rate": 0.017345206275051775
+     },
+     "0.005": {
+      "threshold": 0.34198564291000366,
+      "actual_fpr": 0.005910257407263395,
+      "detection_rate": 0.23529411764705882,
+      "precision_at_base_rate": 0.003965723125356203
+     },
+     "0.010": {
+      "threshold": 0.22237004339694977,
+      "actual_fpr": 0.0112761490006999,
+      "detection_rate": 0.27450980392156865,
+      "precision_at_base_rate": 0.002428758903606646
+     },
+     "0.020": {
+      "threshold": 0.13658739626407623,
+      "actual_fpr": 0.022785597635897038,
+      "detection_rate": 0.3137254901960784,
+      "precision_at_base_rate": 0.0013751029176751967
+     },
+     "0.050": {
+      "threshold": 0.07985973358154297,
+      "actual_fpr": 0.04953728905824714,
+      "detection_rate": 0.6274509803921569,
+      "precision_at_base_rate": 0.001265147621468021
+     },
+     "0.100": {
+      "threshold": 0.05150952190160751,
+      "actual_fpr": 0.10016330974414807,
+      "detection_rate": 0.7647058823529411,
+      "precision_at_base_rate": 0.0007629528912611144
+     }
+    }
+   },
+   "Shellcode": {
+    "test_only": {
+     "auroc": 0.7502518535247598,
+     "ci_low": 0.7247321134824457,
+     "ci_high": 0.7757715935670738,
+     "n_pos": 219,
+     "n_neg": 12859
+    },
+    "extended": {
+     "auroc": 0.7465549153706021,
+     "ci_low": 0.7279917243387113,
+     "ci_high": 0.765118106402493,
+     "n_pos": 437,
+     "n_neg": 12859
+    },
+    "extended_vs_known": {
+     "auroc": 0.5181965656877827,
+     "ci_low": 0.5003306669712755,
+     "ci_high": 0.53606246440429,
+     "n_pos": 437,
+     "n_neg": 24168
+    },
+    "sweep_extended": {
+     "0.001": {
+      "threshold": 1.2399492263793945,
+      "actual_fpr": 0.0007776654483241309,
+      "detection_rate": 0.006864988558352402,
+      "precision_at_base_rate": 0.0008820784151865379
+     },
+     "0.005": {
+      "threshold": 0.34198564291000366,
+      "actual_fpr": 0.005910257407263395,
+      "detection_rate": 0.043478260869565216,
+      "precision_at_base_rate": 0.000735173426090544
+     },
+     "0.010": {
+      "threshold": 0.22237004339694977,
+      "actual_fpr": 0.0112761490006999,
+      "detection_rate": 0.057208237986270026,
+      "precision_at_base_rate": 0.0005071318617457032
+     },
+     "0.020": {
+      "threshold": 0.13658739626407623,
+      "actual_fpr": 0.022785597635897038,
+      "detection_rate": 0.06636155606407322,
+      "precision_at_base_rate": 0.0002911877420963542
+     },
+     "0.050": {
+      "threshold": 0.07985973358154297,
+      "actual_fpr": 0.04953728905824714,
+      "detection_rate": 0.11670480549199085,
+      "precision_at_base_rate": 0.0002355578713998394
+     },
+     "0.100": {
+      "threshold": 0.05150952190160751,
+      "actual_fpr": 0.10016330974414807,
+      "detection_rate": 0.2745995423340961,
+      "precision_at_base_rate": 0.00027410408996129064
+     }
+    }
+   }
+  },
+  "msp": {
+   "Worms": {
+    "test_only": {
+     "auroc": 0.8134660549031806,
+     "ci_low": 0.7691335985939918,
+     "ci_high": 0.8577985112123694,
+     "n_pos": 25,
+     "n_neg": 12859
+    },
+    "extended": {
+     "auroc": 0.8170930865541642,
+     "ci_low": 0.7875826789332256,
+     "ci_high": 0.8466034941751028,
+     "n_pos": 51,
+     "n_neg": 12859
+    },
+    "extended_vs_known": {
+     "auroc": 0.6531586898248208,
+     "ci_low": 0.6078196123909531,
+     "ci_high": 0.6984977672586886,
+     "n_pos": 51,
+     "n_neg": 24168
+    },
+    "extended_bootstrap": {
+     "auroc": 0.8170930865541642,
+     "ci_low": 0.7895913673035899,
+     "ci_high": 0.847002137817566
+    },
+    "sweep_extended": {
+     "0.001": {
+      "threshold": 0.7070355415344238,
+      "actual_fpr": 0.0013997978069834357,
+      "detection_rate": 0.0196078431372549,
+      "precision_at_base_rate": 0.0013989428348158456
+     },
+     "0.005": {
+      "threshold": 0.6508224010467529,
+      "actual_fpr": 0.007154522124582004,
+      "detection_rate": 0.0392156862745098,
+      "precision_at_base_rate": 0.0005478789492159801
+     },
+     "0.010": {
+      "threshold": 0.6253789663314819,
+      "actual_fpr": 0.01182051481452679,
+      "detection_rate": 0.058823529411764705,
+      "precision_at_base_rate": 0.000497441516579611
+     },
+     "0.020": {
+      "threshold": 0.5855633616447449,
+      "actual_fpr": 0.020996967104751536,
+      "detection_rate": 0.11764705882352941,
+      "precision_at_base_rate": 0.0005600472183523019
+     },
+     "0.050": {
+      "threshold": 0.5057750344276428,
+      "actual_fpr": 0.0475153588926044,
+      "detection_rate": 0.27450980392156865,
+      "precision_at_base_rate": 0.0005774527053144103
+     },
+     "0.100": {
+      "threshold": 0.4752626419067383,
+      "actual_fpr": 0.09650828213702466,
+      "detection_rate": 0.27450980392156865,
+      "precision_at_base_rate": 0.0002843892525329124
+     }
+    }
+   },
+   "Shellcode": {
+    "test_only": {
+     "auroc": 0.9317348224738922,
+     "ci_low": 0.9181901055472845,
+     "ci_high": 0.9452795394004998,
+     "n_pos": 219,
+     "n_neg": 12859
+    },
+    "extended": {
+     "auroc": 0.9312259014913203,
+     "ci_low": 0.9215143716772883,
+     "ci_high": 0.9409374313053523,
+     "n_pos": 437,
+     "n_neg": 12859
+    },
+    "extended_vs_known": {
+     "auroc": 0.8280438437421649,
+     "ci_low": 0.8127834009824346,
+     "ci_high": 0.8433042865018952,
+     "n_pos": 437,
+     "n_neg": 24168
+    },
+    "sweep_extended": {
+     "0.001": {
+      "threshold": 0.7070355415344238,
+      "actual_fpr": 0.0013997978069834357,
+      "detection_rate": 0.11670480549199085,
+      "precision_at_base_rate": 0.008269146509070346
+     },
+     "0.005": {
+      "threshold": 0.6508224010467529,
+      "actual_fpr": 0.007154522124582004,
+      "detection_rate": 0.3707093821510298,
+      "precision_at_base_rate": 0.005155273142256826
+     },
+     "0.010": {
+      "threshold": 0.6253789663314819,
+      "actual_fpr": 0.01182051481452679,
+      "detection_rate": 0.4691075514874142,
+      "precision_at_base_rate": 0.003953294492634916
+     },
+     "0.020": {
+      "threshold": 0.5855633616447449,
+      "actual_fpr": 0.020996967104751536,
+      "detection_rate": 0.5766590389016019,
+      "precision_at_base_rate": 0.002739143220235584
+     },
+     "0.050": {
+      "threshold": 0.5057750344276428,
+      "actual_fpr": 0.0475153588926044,
+      "detection_rate": 0.7276887871853547,
+      "precision_at_base_rate": 0.0015292920443158262
+     },
+     "0.100": {
+      "threshold": 0.4752626419067383,
+      "actual_fpr": 0.09650828213702466,
+      "detection_rate": 0.7482837528604119,
+      "precision_at_base_rate": 0.0007748337434613352
+     }
+    }
+   }
+  },
+  "energy": {
+   "Worms": {
+    "test_only": {
+     "auroc": 0.8896337195738394,
+     "ci_low": 0.855328771548419,
+     "ci_high": 0.9239386675992598,
+     "n_pos": 25,
+     "n_neg": 12859
+    },
+    "extended": {
+     "auroc": 0.8965262751807309,
+     "ci_low": 0.8737905428049013,
+     "ci_high": 0.9192620075565605,
+     "n_pos": 51,
+     "n_neg": 12859
+    },
+    "extended_vs_known": {
+     "auroc": 0.7622812696743708,
+     "ci_low": 0.7256803333923038,
+     "ci_high": 0.7988822059564379,
+     "n_pos": 51,
+     "n_neg": 24168
+    },
+    "extended_bootstrap": {
+     "auroc": 0.8965262751807309,
+     "ci_low": 0.8737837541113342,
+     "ci_high": 0.919237346544497
+    },
+    "sweep_extended": {
+     "0.001": {
+      "threshold": -2.457078695297241,
+      "actual_fpr": 0.0018663970759779144,
+      "detection_rate": 0.0,
+      "precision_at_base_rate": 0.0
+     },
+     "0.005": {
+      "threshold": -2.807100772857666,
+      "actual_fpr": 0.007232288669414418,
+      "detection_rate": 0.0196078431372549,
+      "precision_at_base_rate": 0.00027106894380038194
+     },
+     "0.010": {
+      "threshold": -2.993884325027466,
+      "actual_fpr": 0.014153511159499184,
+      "detection_rate": 0.09803921568627451,
+      "precision_at_base_rate": 0.0006922744656843278
+     },
+     "0.020": {
+      "threshold": -3.204198122024536,
+      "actual_fpr": 0.024340928532545297,
+      "detection_rate": 0.23529411764705882,
+      "precision_at_base_rate": 0.0009658233613172874
+     },
+     "0.050": {
+      "threshold": -3.5188217163085938,
+      "actual_fpr": 0.05132591958939264,
+      "detection_rate": 0.4117647058823529,
+      "precision_at_base_rate": 0.0008016919098872038
+     },
+     "0.100": {
+      "threshold": -3.894102096557617,
+      "actual_fpr": 0.0985302123026674,
+      "detection_rate": 0.5098039215686274,
+      "precision_at_base_rate": 0.000517192850636682
+     }
+    }
+   },
+   "Shellcode": {
+    "test_only": {
+     "auroc": 0.9762023719861469,
+     "ci_low": 0.9707902837853227,
+     "ci_high": 0.9816144601869711,
+     "n_pos": 219,
+     "n_neg": 12859
+    },
+    "extended": {
+     "auroc": 0.9780632500044936,
+     "ci_low": 0.9745975753626851,
+     "ci_high": 0.981528924646302,
+     "n_pos": 437,
+     "n_neg": 12859
+    },
+    "extended_vs_known": {
+     "auroc": 0.9231957627651444,
+     "ci_low": 0.9156576781796375,
+     "ci_high": 0.9307338473506512,
+     "n_pos": 437,
+     "n_neg": 24168
+    },
+    "sweep_extended": {
+     "0.001": {
+      "threshold": -2.457078695297241,
+      "actual_fpr": 0.0018663970759779144,
+      "detection_rate": 0.12585812356979406,
+      "precision_at_base_rate": 0.006698870282594492
+     },
+     "0.005": {
+      "threshold": -2.807100772857666,
+      "actual_fpr": 0.007232288669414418,
+      "detection_rate": 0.38443935926773454,
+      "precision_at_base_rate": 0.005288017378791564
+     },
+     "0.010": {
+      "threshold": -2.993884325027466,
+      "actual_fpr": 0.014153511159499184,
+      "detection_rate": 0.5354691075514875,
+      "precision_at_base_rate": 0.003769411339833876
+     },
+     "0.020": {
+      "threshold": -3.204198122024536,
+      "actual_fpr": 0.024340928532545297,
+      "detection_rate": 0.7139588100686499,
+      "precision_at_base_rate": 0.0029248751251587262
+     },
+     "0.050": {
+      "threshold": -3.5188217163085938,
+      "actual_fpr": 0.05132591958939264,
+      "detection_rate": 0.9061784897025171,
+      "precision_at_base_rate": 0.00176260207712628
+     },
+     "0.100": {
+      "threshold": -3.894102096557617,
+      "actual_fpr": 0.0985302123026674,
+      "detection_rate": 0.9679633867276888,
+      "precision_at_base_rate": 0.0009815365091814744
+     }
+    }
+   }
+  },
+  "max_logit": {
+   "Worms": {
+    "test_only": {
+     "auroc": 0.8919760479041918,
+     "ci_low": 0.8626589807037119,
+     "ci_high": 0.9212931151046717,
+     "n_pos": 25,
+     "n_neg": 12859
+    },
+    "extended": {
+     "auroc": 0.8992054088919182,
+     "ci_low": 0.8803407526952313,
+     "ci_high": 0.9180700650886052,
+     "n_pos": 51,
+     "n_neg": 12859
+    },
+    "extended_vs_known": {
+     "auroc": 0.7527613080982143,
+     "ci_low": 0.7210419292492307,
+     "ci_high": 0.7844806869471979,
+     "n_pos": 51,
+     "n_neg": 24168
+    },
+    "extended_bootstrap": {
+     "auroc": 0.8992054088919182,
+     "ci_low": 0.8808615389541773,
+     "ci_high": 0.9173465140002652
+    },
+    "sweep_extended": {
+     "0.001": {
+      "threshold": -1.2656835317611694,
+      "actual_fpr": 0.0012442647173186096,
+      "detection_rate": 0.0,
+      "precision_at_base_rate": 0.0
+     },
+     "0.005": {
+      "threshold": -1.856544852256775,
+      "actual_fpr": 0.0074655883039116576,
+      "detection_rate": 0.0196078431372549,
+      "precision_at_base_rate": 0.0002626002637683744
+     },
+     "0.010": {
+      "threshold": -2.058549642562866,
+      "actual_fpr": 0.01205381444902403,
+      "detection_rate": 0.0784313725490196,
+      "precision_at_base_rate": 0.0006503186714473527
+     },
+     "0.020": {
+      "threshold": -2.362312078475952,
+      "actual_fpr": 0.02332996344972393,
+      "detection_rate": 0.17647058823529413,
+      "precision_at_base_rate": 0.0007559155728307519
+     },
+     "0.050": {
+      "threshold": -2.8749446868896484,
+      "actual_fpr": 0.05023718796173886,
+      "detection_rate": 0.27450980392156865,
+      "precision_at_base_rate": 0.0005461836560064185
+     },
+     "0.100": {
+      "threshold": -3.396880865097046,
+      "actual_fpr": 0.09471965160587915,
+      "detection_rate": 0.5098039215686274,
+      "precision_at_base_rate": 0.000537988265858883
+     }
+    }
+   },
+   "Shellcode": {
+    "test_only": {
+     "auroc": 0.9748877977899387,
+     "ci_low": 0.9695546002775579,
+     "ci_high": 0.9802209953023195,
+     "n_pos": 219,
+     "n_neg": 12859
+    },
+    "extended": {
+     "auroc": 0.9764071963060713,
+     "ci_low": 0.9728250885883399,
+     "ci_high": 0.9799893040238027,
+     "n_pos": 437,
+     "n_neg": 12859
+    },
+    "extended_vs_known": {
+     "auroc": 0.9021830027337243,
+     "ci_low": 0.8948707023308519,
+     "ci_high": 0.9094953031365968,
+     "n_pos": 437,
+     "n_neg": 24168
+    },
+    "sweep_extended": {
+     "0.001": {
+      "threshold": -1.2656835317611694,
+      "actual_fpr": 0.0012442647173186096,
+      "detection_rate": 0.10983981693363844,
+      "precision_at_base_rate": 0.008751310076358735
+     },
+     "0.005": {
+      "threshold": -1.856544852256775,
+      "actual_fpr": 0.0074655883039116576,
+      "detection_rate": 0.37528604118993136,
+      "precision_at_base_rate": 0.005002232944017969
+     },
+     "0.010": {
+      "threshold": -2.058549642562866,
+      "actual_fpr": 0.01205381444902403,
+      "detection_rate": 0.505720823798627,
+      "precision_at_base_rate": 0.004178412415155338
+     },
+     "0.020": {
+      "threshold": -2.362312078475952,
+      "actual_fpr": 0.02332996344972393,
+      "detection_rate": 0.7116704805491991,
+      "precision_at_base_rate": 0.0030414831382065163
+     },
+     "0.050": {
+      "threshold": -2.8749446868896484,
+      "actual_fpr": 0.05023718796173886,
+      "detection_rate": 0.8810068649885584,
+      "precision_at_base_rate": 0.0017507993374516122
+     },
+     "0.100": {
+      "threshold": -3.396880865097046,
+      "actual_fpr": 0.09471965160587915,
+      "detection_rate": 0.9519450800915332,
+      "precision_at_base_rate": 0.0010041045548727558
+     }
+    }
+   }
+  },
+  "p_attack": {
+   "Worms": {
+    "test_only": {
+     "auroc": 0.9989268216813127,
+     "ci_low": 0.998101417112641,
+     "ci_high": 0.9997522262499845,
+     "n_pos": 25,
+     "n_neg": 12859
+    },
+    "extended": {
+     "auroc": 0.9986642452299372,
+     "ci_low": 0.997936058911434,
+     "ci_high": 0.9993924315484405,
+     "n_pos": 51,
+     "n_neg": 12859
+    },
+    "extended_vs_known": {
+     "auroc": 0.799226087323377,
+     "ci_low": 0.7778532448136958,
+     "ci_high": 0.8205989298330582,
+     "n_pos": 51,
+     "n_neg": 24168
+    },
+    "extended_bootstrap": {
+     "auroc": 0.9986642452299372,
+     "ci_low": 0.9978178478794892,
+     "ci_high": 0.9993153875594877
+    },
+    "sweep_extended": {
+     "0.001": {
+      "threshold": 0.9418601393699646,
+      "actual_fpr": 0.001788630531145501,
+      "detection_rate": 0.8431372549019608,
+      "precision_at_base_rate": 0.045020975814223436
+     },
+     "0.005": {
+      "threshold": 0.8395745754241943,
+      "actual_fpr": 0.005443658138268917,
+      "detection_rate": 0.9019607843137255,
+      "precision_at_base_rate": 0.016300565278650123
+     },
+     "0.010": {
+      "threshold": 0.7588258981704712,
+      "actual_fpr": 0.0112761490006999,
+      "detection_rate": 1.0,
+      "precision_at_base_rate": 0.008791192263149188
+     },
+     "0.020": {
+      "threshold": 0.6868281364440918,
+      "actual_fpr": 0.022241231822070145,
+      "detection_rate": 1.0,
+      "precision_at_base_rate": 0.004476474575232727
+     },
+     "0.050": {
+      "threshold": 0.5760457515716553,
+      "actual_fpr": 0.052725717396376076,
+      "detection_rate": 1.0,
+      "precision_at_base_rate": 0.0018932063206207254
+     },
+     "0.100": {
+      "threshold": 0.4955252408981323,
+      "actual_fpr": 0.09891904502682945,
+      "detection_rate": 1.0,
+      "precision_at_base_rate": 0.0010100076290567705
+     }
+    }
+   },
+   "Shellcode": {
+    "test_only": {
+     "auroc": 0.9880580415401186,
+     "ci_low": 0.9845728236347532,
+     "ci_high": 0.9915432594454839,
+     "n_pos": 219,
+     "n_neg": 12859
+    },
+    "extended": {
+     "auroc": 0.9879198481399114,
+     "ci_low": 0.9853459664981877,
+     "ci_high": 0.9904937297816351,
+     "n_pos": 437,
+     "n_neg": 12859
+    },
+    "extended_vs_known": {
+     "auroc": 0.6860224519136449,
+     "ci_low": 0.6776954901282176,
+     "ci_high": 0.6943494136990721,
+     "n_pos": 437,
+     "n_neg": 24168
+    },
+    "sweep_extended": {
+     "0.001": {
+      "threshold": 0.9418601393699646,
+      "actual_fpr": 0.001788630531145501,
+      "detection_rate": 0.2654462242562929,
+      "precision_at_base_rate": 0.014625166213454477
+     },
+     "0.005": {
+      "threshold": 0.8395745754241943,
+      "actual_fpr": 0.005443658138268917,
+      "detection_rate": 0.5652173913043478,
+      "precision_at_base_rate": 0.010277360928986323
+     },
+     "0.010": {
+      "threshold": 0.7588258981704712,
+      "actual_fpr": 0.0112761490006999,
+      "detection_rate": 0.7643020594965675,
+      "precision_at_base_rate": 0.006733077733001839
+     },
+     "0.020": {
+      "threshold": 0.6868281364440918,
+      "actual_fpr": 0.022241231822070145,
+      "detection_rate": 0.8489702517162472,
+      "precision_at_base_rate": 0.0038029648585682706
+     },
+     "0.050": {
+      "threshold": 0.5760457515716553,
+      "actual_fpr": 0.052725717396376076,
+      "detection_rate": 0.9610983981693364,
+      "precision_at_base_rate": 0.0018196915801783173
+     },
+     "0.100": {
+      "threshold": 0.4955252408981323,
+      "actual_fpr": 0.09891904502682945,
+      "detection_rate": 0.9816933638443935,
+      "precision_at_base_rate": 0.0009915361202236196
+     }
+    }
+   }
+  }
+ },
+ "recon_error_mean": {
+  "benign_test": 0.029782932251691818,
+  "Worms": 0.3222777545452118,
+  "Shellcode": 0.0752410814166069
+ },
+ "threshold": 0.07985973358154297,
+ "checkpoint": "last.pt",
+ "head_combination": {
+  "benign": {
+   "n": 12859,
+   "flagged_by_reconstruction": 0.04953728905824714,
+   "classifier_predicts_attack": 0.06547943074889183,
+   "flagged_and_classifier_attack": 0.010031884283381289,
+   "flagged_only": 0.03950540477486585,
+   "classifier_attack_only": 0.05544754646551054,
+   "neither": 0.8950151644762423,
+   "alert_either_head": 0.10498483552375767
+  },
+  "known_attacks": {
+   "n": 11309,
+   "flagged_by_reconstruction": 0.55893536121673,
+   "classifier_predicts_attack": 0.8724025112742064,
+   "flagged_and_classifier_attack": 0.5501812715536298,
+   "flagged_only": 0.008754089663100185,
+   "classifier_attack_only": 0.32222123972057654,
+   "neither": 0.11884339906269344,
+   "alert_either_head": 0.8811566009373065,
+   "classifier_correct_class": 0.6377221681846317
+  },
+  "Worms": {
+   "n": 51,
+   "flagged_by_reconstruction": 0.6274509803921569,
+   "classifier_predicts_attack": 1.0,
+   "flagged_and_classifier_attack": 0.6274509803921569,
+   "flagged_only": 0.0,
+   "classifier_attack_only": 0.37254901960784315,
+   "neither": 0.0,
+   "alert_either_head": 1.0
+  },
+  "Shellcode": {
+   "n": 437,
+   "flagged_by_reconstruction": 0.11670480549199085,
+   "classifier_predicts_attack": 0.8672768878718535,
+   "flagged_and_classifier_attack": 0.11441647597254005,
+   "flagged_only": 0.002288329519450801,
+   "classifier_attack_only": 0.7528604118993135,
+   "neither": 0.13043478260869565,
+   "alert_either_head": 0.8695652173913043
+  }
+ }
+}

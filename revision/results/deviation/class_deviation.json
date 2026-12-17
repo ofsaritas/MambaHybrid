@@ -1,0 +1,259 @@
+{
+ "CICIDS2017": {
+  "Bot": {
+   "n_test": 293,
+   "knn_auroc": 0.5167589590443685,
+   "knn_ci": [
+    0.47729350950766386,
+    0.5562244085810731
+   ],
+   "median_abs_shift": 0.001758486032485962,
+   "frac_features_d_gt_0_8": 0.04285714285714286,
+   "group": "low"
+  },
+  "DDoS": {
+   "n_test": 19203,
+   "knn_auroc": 0.936074468832995,
+   "knn_ci": [
+    0.9338505356770513,
+    0.9382984019889388
+   ],
+   "median_abs_shift": 0.027268148958683014,
+   "frac_features_d_gt_0_8": 0.17142857142857143,
+   "group": "high"
+  },
+  "DoS GoldenEye": {
+   "n_test": 1543,
+   "knn_auroc": 0.9647175307841866,
+   "knn_ci": [
+    0.9617668485335175,
+    0.9676682130348558
+   ],
+   "median_abs_shift": 0.15377072989940643,
+   "frac_features_d_gt_0_8": 0.21428571428571427,
+   "group": "high"
+  },
+  "DoS Hulk": {
+   "n_test": 25928,
+   "knn_auroc": 0.9486249562500001,
+   "knn_ci": [
+    0.9462773368434291,
+    0.9509725756565711
+   ],
+   "median_abs_shift": 0.12869814038276672,
+   "frac_features_d_gt_0_8": 0.32857142857142857,
+   "group": "high"
+  },
+  "DoS Slowhttptest": {
+   "n_test": 784,
+   "knn_auroc": 0.6453144132653061,
+   "knn_ci": [
+    0.6222637929749205,
+    0.6683650335556918
+   ],
+   "median_abs_shift": 0.09234552830457687,
+   "frac_features_d_gt_0_8": 0.2571428571428571,
+   "group": "low"
+  },
+  "DoS slowloris": {
+   "n_test": 808,
+   "knn_auroc": 0.9620212871287129,
+   "knn_ci": [
+    0.9582403261850447,
+    0.9658022480723811
+   ],
+   "median_abs_shift": 0.043852195143699646,
+   "frac_features_d_gt_0_8": 0.32857142857142857,
+   "group": "high"
+  },
+  "FTP-Patator": {
+   "n_test": 890,
+   "knn_auroc": 0.8603289325842696,
+   "knn_ci": [
+    0.8527291245401786,
+    0.8679287406283606
+   ],
+   "median_abs_shift": 0.028224527835845947,
+   "frac_features_d_gt_0_8": 0.08571428571428572,
+   "group": "intermediate"
+  },
+  "Heartbleed": {
+   "n_test": 1,
+   "knn_auroc": 0.9992,
+   "knn_ci": [
+    0.9988081470349259,
+    0.999591852965074
+   ],
+   "median_abs_shift": 0.04687928408384323,
+   "frac_features_d_gt_0_8": 0.44285714285714284,
+   "group": "high"
+  },
+  "Infiltration": {
+   "n_test": 5,
+   "knn_auroc": 0.99572,
+   "knn_ci": [
+    0.9904687404368775,
+    1.0
+   ],
+   "median_abs_shift": 0.30596181750297546,
+   "frac_features_d_gt_0_8": 0.5428571428571428,
+   "group": "high"
+  },
+  "PortScan": {
+   "n_test": 13623,
+   "knn_auroc": 0.7975963646039785,
+   "knn_ci": [
+    0.792901763449436,
+    0.8022909657585211
+   ],
+   "median_abs_shift": 0.000823676586151123,
+   "frac_features_d_gt_0_8": 0.1,
+   "group": "intermediate"
+  },
+  "SSH-Patator": {
+   "n_test": 483,
+   "knn_auroc": 0.9077490683229814,
+   "knn_ci": [
+    0.8988761312041397,
+    0.9166220054418232
+   ],
+   "median_abs_shift": 0.07338228076696396,
+   "frac_features_d_gt_0_8": 0.18571428571428572,
+   "group": "high"
+  },
+  "Web Attack \ufffd Brute Force": {
+   "n_test": 220,
+   "knn_auroc": 0.2775005681818182,
+   "knn_ci": [
+    0.23996857090143048,
+    0.31503256546220587
+   ],
+   "median_abs_shift": 0.01733112335205078,
+   "frac_features_d_gt_0_8": 0.1,
+   "group": "low"
+  },
+  "Web Attack \ufffd Sql Injection": {
+   "n_test": 3,
+   "knn_auroc": 0.826,
+   "knn_ci": [
+    0.7323734222173333,
+    0.9196265777826667
+   ],
+   "median_abs_shift": 0.0011668205261230469,
+   "frac_features_d_gt_0_8": 0.07142857142857142,
+   "group": "intermediate"
+  },
+  "Web Attack \ufffd XSS": {
+   "n_test": 98,
+   "knn_auroc": 0.1944658163265306,
+   "knn_ci": [
+    0.15704979700880273,
+    0.23188183564425846
+   ],
+   "median_abs_shift": 0.01733112335205078,
+   "frac_features_d_gt_0_8": 0.1,
+   "group": "low"
+  }
+ },
+ "UNSW-NB15": {
+  "Analysis": {
+   "n_test": 305,
+   "knn_auroc": 0.8314311976430363,
+   "knn_ci": [
+    0.8065155320794868,
+    0.8563468632065858
+   ],
+   "median_abs_shift": 0.051183439791202545,
+   "frac_features_d_gt_0_8": 0.2619047619047619,
+   "group": "intermediate"
+  },
+  "Backdoor": {
+   "n_test": 282,
+   "knn_auroc": 0.8635688005034418,
+   "knn_ci": [
+    0.8398442992780621,
+    0.8872933017288214
+   ],
+   "median_abs_shift": 0.016282759606838226,
+   "frac_features_d_gt_0_8": 0.2857142857142857,
+   "group": "intermediate"
+  },
+  "DoS": {
+   "n_test": 825,
+   "knn_auroc": 0.8537837194560113,
+   "knn_ci": [
+    0.8393531354364141,
+    0.8682143034756085
+   ],
+   "median_abs_shift": 0.02671366184949875,
+   "frac_features_d_gt_0_8": 0.047619047619047616,
+   "group": "intermediate"
+  },
+  "Exploits": {
+   "n_test": 4115,
+   "knn_auroc": 0.9026399710402301,
+   "knn_ci": [
+    0.8972917492228248,
+    0.9079881928576353
+   ],
+   "median_abs_shift": 0.0334225669503212,
+   "frac_features_d_gt_0_8": 0.09523809523809523,
+   "group": "high"
+  },
+  "Fuzzers": {
+   "n_test": 3144,
+   "knn_auroc": 0.6574630059797131,
+   "knn_ci": [
+    0.6471019580659481,
+    0.6678240538934781
+   ],
+   "median_abs_shift": 0.02671366184949875,
+   "frac_features_d_gt_0_8": 0.07142857142857142,
+   "group": "low"
+  },
+  "Generic": {
+   "n_test": 1140,
+   "knn_auroc": 0.9525484233174115,
+   "knn_ci": [
+    0.945203205728607,
+    0.959893640906216
+   ],
+   "median_abs_shift": 0.12841427326202393,
+   "frac_features_d_gt_0_8": 0.35714285714285715,
+   "group": "high"
+  },
+  "Reconnaissance": {
+   "n_test": 1498,
+   "knn_auroc": 0.6986701868920074,
+   "knn_ci": [
+    0.6850721833414867,
+    0.7122681904425282
+   ],
+   "median_abs_shift": 0.02671366184949875,
+   "frac_features_d_gt_0_8": 0.11904761904761904,
+   "group": "low"
+  },
+  "Shellcode": {
+   "n_test": 219,
+   "knn_auroc": 0.546487349087628,
+   "knn_ci": [
+    0.5105585206134943,
+    0.5824161775617617
+   ],
+   "median_abs_shift": 0.022074073553085327,
+   "frac_features_d_gt_0_8": 0.16666666666666666,
+   "group": "low"
+  },
+  "Worms": {
+   "n_test": 25,
+   "knn_auroc": 0.8970215413329186,
+   "knn_ci": [
+    0.8355556258688811,
+    0.958487456796956
+   ],
+   "median_abs_shift": 0.057222891598939896,
+   "frac_features_d_gt_0_8": 0.23809523809523808,
+   "group": "intermediate"
+  }
+ }
+}

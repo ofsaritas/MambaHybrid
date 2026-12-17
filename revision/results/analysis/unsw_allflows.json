@@ -1,0 +1,92 @@
+{
+ "seed_1": {
+  "Worms": {
+   "n_val_test": 51,
+   "n_all": 171,
+   "auroc_val_test": 0.9127749085480681,
+   "auroc_all": 0.9111369423376987,
+   "ci_half_val_test": 0.038784468106223935,
+   "ci_half_all": 0.02340477294752974
+  },
+  "Shellcode": {
+   "n_val_test": 437,
+   "n_all": 1456,
+   "auroc_val_test": 0.6865116686298122,
+   "auroc_all": 0.6784129311663529,
+   "ci_half_val_test": 0.022741228092775234,
+   "ci_half_all": 0.01333468728737175
+  }
+ },
+ "seed_2": {
+  "Worms": {
+   "n_val_test": 51,
+   "n_all": 171,
+   "auroc_val_test": 0.9519174027803826,
+   "auroc_all": 0.939191564467329,
+   "ci_half_val_test": 0.019260202909829993,
+   "ci_half_all": 0.01743344713124384
+  },
+  "Shellcode": {
+   "n_val_test": 437,
+   "n_all": 1456,
+   "auroc_val_test": 0.7330183758608374,
+   "auroc_all": 0.7259693631860014,
+   "ci_half_val_test": 0.02245670093743235,
+   "ci_half_all": 0.013281155459533123
+  }
+ },
+ "seed_3": {
+  "Worms": {
+   "n_val_test": 51,
+   "n_all": 171,
+   "auroc_val_test": 0.9302678066327238,
+   "auroc_all": 0.9163495747170504,
+   "ci_half_val_test": 0.028108069289523807,
+   "ci_half_all": 0.019989470813603583
+  },
+  "Shellcode": {
+   "n_val_test": 437,
+   "n_all": 1456,
+   "auroc_val_test": 0.6968883416560145,
+   "auroc_all": 0.6854937459888273,
+   "ci_half_val_test": 0.022680806304792744,
+   "ci_half_all": 0.013436244388810303
+  }
+ },
+ "seed_4": {
+  "Worms": {
+   "n_val_test": 51,
+   "n_all": 171,
+   "auroc_val_test": 0.9329606638518225,
+   "auroc_all": 0.913235729497942,
+   "ci_half_val_test": 0.03699509078983054,
+   "ci_half_all": 0.02611759143931236
+  },
+  "Shellcode": {
+   "n_val_test": 437,
+   "n_all": 1456,
+   "auroc_val_test": 0.6194911434226854,
+   "auroc_all": 0.6144870954537337,
+   "ci_half_val_test": 0.027363777562395497,
+   "ci_half_all": 0.015654207025317057
+  }
+ },
+ "seed_42": {
+  "Worms": {
+   "n_val_test": 51,
+   "n_all": 171,
+   "auroc_val_test": 0.926530437978131,
+   "auroc_all": 0.9195407317058752,
+   "ci_half_val_test": 0.04149257254583971,
+   "ci_half_all": 0.02292587574680449
+  },
+  "Shellcode": {
+   "n_val_test": 437,
+   "n_all": 1456,
+   "auroc_val_test": 0.7209664299443551,
+   "auroc_all": 0.7178268961577344,
+   "ci_half_val_test": 0.023359563916864334,
+   "ci_half_all": 0.013159007492224872
+  }
+ }
+}

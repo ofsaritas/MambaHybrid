@@ -1,0 +1,88 @@
+{
+ "v1": {
+  "zeroday_auroc_test_only": {
+   "Bot": {
+    "stored_official_kernel": 0.6491952477099967,
+    "ours": 0.642112788100367,
+    "abs_diff": 0.007082459609629721
+   },
+   "PortScan": {
+    "stored_official_kernel": 0.5422672261743352,
+    "ours": 0.6264874223698847,
+    "abs_diff": 0.08422019619554955
+   }
+  },
+  "known_class_metrics": {
+   "accuracy": {
+    "stored_official_kernel": 0.947521787146184,
+    "ours": 0.9556578741572663,
+    "abs_diff": 0.008136087011082371
+   },
+   "weighted_f1": {
+    "stored_official_kernel": 0.9627728930364011,
+    "ours": 0.9643631542565907,
+    "abs_diff": 0.0015902612201895705
+   },
+   "macro_f1": {
+    "stored_official_kernel": 0.5181385338809176,
+    "ours": 0.5533244268995675,
+    "abs_diff": 0.03518589301864994
+   },
+   "mcc": {
+    "stored_official_kernel": 0.7038435238276035,
+    "ours": 0.8539080825009168,
+    "abs_diff": 0.15006455867331325
+   }
+  },
+  "recon_error": {
+   "benign_mean": {
+    "stored_official_kernel": 0.0037882474716752768,
+    "ours": 0.008535264991223812,
+    "abs_diff": 0.004747017519548535
+   }
+  }
+ },
+ "v2": {
+  "zeroday_auroc_test_only": {
+   "DDoS": {
+    "stored_official_kernel": 0.9481144526436558,
+    "ours": 0.9481144448606849,
+    "abs_diff": 7.782970934400169e-09
+   },
+   "DoS Hulk": {
+    "stored_official_kernel": 0.9496815187177587,
+    "ours": 0.9496815186564366,
+    "abs_diff": 6.132216956444836e-11
+   }
+  },
+  "known_class_metrics": {
+   "accuracy": {
+    "stored_official_kernel": 0.9443767555758289,
+    "ours": 0.9443767555758289,
+    "abs_diff": 0.0
+   },
+   "weighted_f1": {
+    "stored_official_kernel": 0.9609681448776842,
+    "ours": 0.9609681448776842,
+    "abs_diff": 0.0
+   },
+   "macro_f1": {
+    "stored_official_kernel": 0.5406144029562857,
+    "ours": 0.5406144029562857,
+    "abs_diff": 0.0
+   },
+   "mcc": {
+    "stored_official_kernel": 0.6932793455944181,
+    "ours": 0.6932793455944181,
+    "abs_diff": 0.0
+   }
+  },
+  "recon_error": {
+   "benign_mean": {
+    "stored_official_kernel": 0.0043798405677080154,
+    "ours": 0.0043798405677080154,
+    "abs_diff": 0.0
+   }
+  }
+ }
+}

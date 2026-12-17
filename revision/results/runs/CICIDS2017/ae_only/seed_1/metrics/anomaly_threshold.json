@@ -1,0 +1,6 @@
+{
+  "threshold": 0.0013021612539887428,
+  "percentile": 95,
+  "benign_val_mse_mean": 0.0007587019936181605,
+  "benign_val_mse_std": 0.0015082991449162364
+}

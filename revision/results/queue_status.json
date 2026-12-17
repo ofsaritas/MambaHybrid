@@ -1,0 +1,496 @@
+{
+ "finished": 54,
+ "total": 54,
+ "log": [
+  {
+   "cfg": "unsw",
+   "ds": "UNSW-NB15",
+   "run": "joint",
+   "seed": 42,
+   "mode": "joint",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "unsw",
+   "ds": "UNSW-NB15",
+   "run": "joint",
+   "seed": 1,
+   "mode": "joint",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "unsw",
+   "ds": "UNSW-NB15",
+   "run": "joint",
+   "seed": 2,
+   "mode": "joint",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "unsw",
+   "ds": "UNSW-NB15",
+   "run": "joint",
+   "seed": 3,
+   "mode": "joint",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "unsw",
+   "ds": "UNSW-NB15",
+   "run": "joint",
+   "seed": 4,
+   "mode": "joint",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "cicids_v1",
+   "ds": "CICIDS2017",
+   "run": "v1_joint",
+   "seed": 42,
+   "mode": "joint",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "cicids_v2",
+   "ds": "CICIDS2017",
+   "run": "v2_joint",
+   "seed": 42,
+   "mode": "joint",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "unsw",
+   "ds": "UNSW-NB15",
+   "run": "ae_only",
+   "seed": 42,
+   "mode": "ae_only",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "unsw",
+   "ds": "UNSW-NB15",
+   "run": "ae_only",
+   "seed": 1,
+   "mode": "ae_only",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "unsw",
+   "ds": "UNSW-NB15",
+   "run": "ae_only",
+   "seed": 2,
+   "mode": "ae_only",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "unsw",
+   "ds": "UNSW-NB15",
+   "run": "ae_only",
+   "seed": 3,
+   "mode": "ae_only",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "unsw",
+   "ds": "UNSW-NB15",
+   "run": "ae_only",
+   "seed": 4,
+   "mode": "ae_only",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "cicids_v2",
+   "ds": "CICIDS2017",
+   "run": "ae_only",
+   "seed": 42,
+   "mode": "ae_only",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "cicids_v1",
+   "ds": "CICIDS2017",
+   "run": "v1_joint",
+   "seed": 1,
+   "mode": "joint",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "cicids_v2",
+   "ds": "CICIDS2017",
+   "run": "v2_joint",
+   "seed": 1,
+   "mode": "joint",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "cicids_v2",
+   "ds": "CICIDS2017",
+   "run": "ae_only",
+   "seed": 1,
+   "mode": "ae_only",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "cicids_v1",
+   "ds": "CICIDS2017",
+   "run": "v1_joint",
+   "seed": 2,
+   "mode": "joint",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "cicids_v2",
+   "ds": "CICIDS2017",
+   "run": "v2_joint",
+   "seed": 2,
+   "mode": "joint",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "cicids_v2",
+   "ds": "CICIDS2017",
+   "run": "ae_only",
+   "seed": 2,
+   "mode": "ae_only",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "cicids_v3_dosfamily",
+   "ds": "CICIDS2017",
+   "run": "v3_joint",
+   "seed": 42,
+   "mode": "joint",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "cicids_v3_dosfamily",
+   "ds": "CICIDS2017",
+   "run": "v3_joint",
+   "seed": 1,
+   "mode": "joint",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "cicids_v3_dosfamily",
+   "ds": "CICIDS2017",
+   "run": "v3_joint",
+   "seed": 2,
+   "mode": "joint",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "unsw",
+   "ds": "UNSW-NB15",
+   "run": "order_reversed",
+   "seed": 42,
+   "mode": "joint",
+   "order": "reversed",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "unsw",
+   "ds": "UNSW-NB15",
+   "run": "order_reversed",
+   "seed": 1,
+   "mode": "joint",
+   "order": "reversed",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "unsw",
+   "ds": "UNSW-NB15",
+   "run": "order_reversed",
+   "seed": 2,
+   "mode": "joint",
+   "order": "reversed",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "unsw",
+   "ds": "UNSW-NB15",
+   "run": "order_perm1",
+   "seed": 42,
+   "mode": "joint",
+   "order": "perm1",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "unsw",
+   "ds": "UNSW-NB15",
+   "run": "order_perm1",
+   "seed": 1,
+   "mode": "joint",
+   "order": "perm1",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "unsw",
+   "ds": "UNSW-NB15",
+   "run": "order_perm1",
+   "seed": 2,
+   "mode": "joint",
+   "order": "perm1",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "unsw",
+   "ds": "UNSW-NB15",
+   "run": "order_perm2",
+   "seed": 42,
+   "mode": "joint",
+   "order": "perm2",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "unsw",
+   "ds": "UNSW-NB15",
+   "run": "order_perm2",
+   "seed": 1,
+   "mode": "joint",
+   "order": "perm2",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "unsw",
+   "ds": "UNSW-NB15",
+   "run": "order_perm2",
+   "seed": 2,
+   "mode": "joint",
+   "order": "perm2",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "unsw_cw",
+   "ds": "UNSW-NB15",
+   "run": "joint_cw",
+   "seed": 42,
+   "mode": "joint",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "unsw_cw",
+   "ds": "UNSW-NB15",
+   "run": "joint_cw",
+   "seed": 1,
+   "mode": "joint",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "unsw_cw",
+   "ds": "UNSW-NB15",
+   "run": "joint_cw",
+   "seed": 2,
+   "mode": "joint",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "cicids_v2",
+   "ds": "CICIDS2017",
+   "run": "v2_order_reversed",
+   "seed": 42,
+   "mode": "joint",
+   "order": "reversed",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "cicids_v2",
+   "ds": "CICIDS2017",
+   "run": "v2_order_reversed",
+   "seed": 1,
+   "mode": "joint",
+   "order": "reversed",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "cicids_v2",
+   "ds": "CICIDS2017",
+   "run": "v2_order_reversed",
+   "seed": 2,
+   "mode": "joint",
+   "order": "reversed",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "cicids_v2",
+   "ds": "CICIDS2017",
+   "run": "v2_order_perm1",
+   "seed": 42,
+   "mode": "joint",
+   "order": "perm1",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "cicids_v2",
+   "ds": "CICIDS2017",
+   "run": "v2_order_perm1",
+   "seed": 1,
+   "mode": "joint",
+   "order": "perm1",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "cicids_v2",
+   "ds": "CICIDS2017",
+   "run": "v2_order_perm1",
+   "seed": 2,
+   "mode": "joint",
+   "order": "perm1",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "cicids_v2_cw",
+   "ds": "CICIDS2017",
+   "run": "v2_joint_cw",
+   "seed": 42,
+   "mode": "joint",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "cicids_v2_cw",
+   "ds": "CICIDS2017",
+   "run": "v2_joint_cw",
+   "seed": 1,
+   "mode": "joint",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "cicids_v2_cw",
+   "ds": "CICIDS2017",
+   "run": "v2_joint_cw",
+   "seed": 2,
+   "mode": "joint",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "cicids_v1",
+   "ds": "CICIDS2017",
+   "run": "v1_joint",
+   "seed": 3,
+   "mode": "joint",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "cicids_v2",
+   "ds": "CICIDS2017",
+   "run": "v2_joint",
+   "seed": 3,
+   "mode": "joint",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "cicids_v1",
+   "ds": "CICIDS2017",
+   "run": "v1_joint",
+   "seed": 4,
+   "mode": "joint",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "cicids_v2",
+   "ds": "CICIDS2017",
+   "run": "v2_joint",
+   "seed": 4,
+   "mode": "joint",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "cicids_v3_dosfamily",
+   "ds": "CICIDS2017",
+   "run": "v3_joint",
+   "seed": 3,
+   "mode": "joint",
+   "order": "orig",
+   "state": "FAILED rc=1",
+   "minutes": 0.2
+  },
+  {
+   "cfg": "cicids_v2",
+   "ds": "CICIDS2017",
+   "run": "ae_only",
+   "seed": 3,
+   "mode": "ae_only",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "cicids_v3_dosfamily",
+   "ds": "CICIDS2017",
+   "run": "v3_joint",
+   "seed": 4,
+   "mode": "joint",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "cicids_v2",
+   "ds": "CICIDS2017",
+   "run": "ae_only",
+   "seed": 4,
+   "mode": "ae_only",
+   "order": "orig",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "cicids_v2",
+   "ds": "CICIDS2017",
+   "run": "v2_order_perm2",
+   "seed": 42,
+   "mode": "joint",
+   "order": "perm2",
+   "state": "skipped_done"
+  },
+  {
+   "cfg": "cicids_v2",
+   "ds": "CICIDS2017",
+   "run": "v2_order_perm2",
+   "seed": 1,
+   "mode": "joint",
+   "order": "perm2",
+   "state": "FAILED rc=1",
+   "minutes": 0.1
+  },
+  {
+   "cfg": "cicids_v2",
+   "ds": "CICIDS2017",
+   "run": "v2_order_perm2",
+   "seed": 2,
+   "mode": "joint",
+   "order": "perm2",
+   "state": "FAILED rc=1",
+   "minutes": 0.1
+  }
+ ],
+ "ALL_DONE": true
+}

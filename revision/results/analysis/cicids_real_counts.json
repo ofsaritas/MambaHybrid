@@ -1,0 +1,97 @@
+{
+ "rows_after_dedup": 2522362,
+ "train_real": 1765653,
+ "train_stored": 1821765,
+ "classes": {
+  "BENIGN": {
+   "train_real": 1467539,
+   "train_stored": 1467539,
+   "val": 314472,
+   "test": 314473
+  },
+  "Bot": {
+   "train_real": 1367,
+   "train_stored": 10000,
+   "val": 293,
+   "test": 293
+  },
+  "DDoS": {
+   "train_real": 89611,
+   "train_stored": 89611,
+   "val": 19202,
+   "test": 19203
+  },
+  "DoS GoldenEye": {
+   "train_real": 7200,
+   "train_stored": 10000,
+   "val": 1543,
+   "test": 1543
+  },
+  "DoS Hulk": {
+   "train_real": 120994,
+   "train_stored": 120994,
+   "val": 25927,
+   "test": 25928
+  },
+  "DoS Slowhttptest": {
+   "train_real": 3660,
+   "train_stored": 10000,
+   "val": 784,
+   "test": 784
+  },
+  "DoS slowloris": {
+   "train_real": 3770,
+   "train_stored": 10000,
+   "val": 807,
+   "test": 808
+  },
+  "FTP-Patator": {
+   "train_real": 4153,
+   "train_stored": 10000,
+   "val": 890,
+   "test": 890
+  },
+  "Heartbleed": {
+   "train_real": 8,
+   "train_stored": 8,
+   "val": 2,
+   "test": 1
+  },
+  "Infiltration": {
+   "train_real": 25,
+   "train_stored": 25,
+   "val": 6,
+   "test": 5
+  },
+  "PortScan": {
+   "train_real": 63573,
+   "train_stored": 63573,
+   "val": 13623,
+   "test": 13623
+  },
+  "SSH-Patator": {
+   "train_real": 2253,
+   "train_stored": 10000,
+   "val": 483,
+   "test": 483
+  },
+  "Web Attack \ufffd Brute Force": {
+   "train_real": 1029,
+   "train_stored": 10000,
+   "val": 221,
+   "test": 220
+  },
+  "Web Attack \ufffd Sql Injection": {
+   "train_real": 15,
+   "train_stored": 15,
+   "val": 3,
+   "test": 3
+  },
+  "Web Attack \ufffd XSS": {
+   "train_real": 456,
+   "train_stored": 10000,
+   "val": 98,
+   "test": 98
+  }
+ }
+}

@@ -1,0 +1,58 @@
+[
+ {
+  "script": "count_real_classes.py",
+  "output": "analysis/cicids_real_counts.json",
+  "ok": true,
+  "max_abs_difference": 0,
+  "other_mismatches": [],
+  "seconds": 3
+ },
+ {
+  "script": "data_checks.py",
+  "output": "analysis/data_checks.json",
+  "ok": true,
+  "max_abs_difference": 0,
+  "other_mismatches": [],
+  "seconds": 17
+ },
+ {
+  "script": "test_zd_common.py",
+  "output": "analysis/delong_coverage.json",
+  "ok": true,
+  "max_abs_difference": 0,
+  "other_mismatches": [],
+  "seconds": 3
+ },
+ {
+  "script": "deviation_analysis.py",
+  "output": "deviation/class_deviation.json",
+  "ok": true,
+  "max_abs_difference": 0,
+  "other_mismatches": [],
+  "seconds": 7
+ },
+ {
+  "script": "all_flows_check.py",
+  "output": "analysis/unsw_allflows.json",
+  "ok": true,
+  "max_abs_difference": 0,
+  "other_mismatches": [],
+  "seconds": 26
+ },
+ {
+  "script": "legacy_check.py",
+  "output": "legacy/legacy_comparison.json",
+  "ok": true,
+  "max_abs_difference": 0.0,
+  "other_mismatches": [],
+  "seconds": 76
+ },
+ {
+  "script": "evidence/leakage_check.py",
+  "output": "analysis/leakage_check.json",
+  "ok": true,
+  "max_abs_difference": 0.0,
+  "other_mismatches": [],
+  "seconds": 8
+ }
+]

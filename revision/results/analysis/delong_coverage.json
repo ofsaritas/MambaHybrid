@@ -1,0 +1,7 @@
+{
+ "n_pos": 25,
+ "n_neg": 3000,
+ "trials": 400,
+ "coverage": 0.915,
+ "max_abs_diff_vs_sklearn": 3.3306690738754696e-16
+}

@@ -1,0 +1,153 @@
+{
+ "run_dir": "revision\\runs\\UNSW-NB15\\ae_only\\seed_3",
+ "dataset": "UNSW-NB15",
+ "holdout": [
+  "Worms",
+  "Shellcode"
+ ],
+ "mode": "ae_only",
+ "checkpoint_epoch": 48,
+ "class_weights_applied": false,
+ "known_class_metrics": null,
+ "n_known_classes": 8,
+ "n_test_known": 24168,
+ "zeroday": {
+  "reconstruction": {
+   "Worms": {
+    "test_only": {
+     "auroc": 0.8916649817248619,
+     "ci_low": 0.8616611376974079,
+     "ci_high": 0.9216688257523158,
+     "n_pos": 25,
+     "n_neg": 12859
+    },
+    "extended": {
+     "auroc": 0.8808738519904423,
+     "ci_low": 0.8580142353868766,
+     "ci_high": 0.903733468594008,
+     "n_pos": 51,
+     "n_neg": 12859
+    },
+    "extended_vs_known": {
+     "auroc": 0.7090233561150379,
+     "ci_low": 0.6636982617928466,
+     "ci_high": 0.7543484504372291,
+     "n_pos": 51,
+     "n_neg": 24168
+    },
+    "extended_bootstrap": {
+     "auroc": 0.8808738519904423,
+     "ci_low": 0.859003231123696,
+     "ci_high": 0.9036341754992688
+    },
+    "sweep_extended": {
+     "0.001": {
+      "threshold": 0.12122583389282227,
+      "actual_fpr": 0.0014775643518158488,
+      "detection_rate": 0.21568627450980393,
+      "precision_at_base_rate": 0.014388819264166148
+     },
+     "0.005": {
+      "threshold": 0.04789372533559799,
+      "actual_fpr": 0.005599191227933743,
+      "detection_rate": 0.21568627450980393,
+      "precision_at_base_rate": 0.0038376975366691273
+     },
+     "0.010": {
+      "threshold": 0.024528158828616142,
+      "actual_fpr": 0.014309044249164009,
+      "detection_rate": 0.21568627450980393,
+      "precision_at_base_rate": 0.0015052239194701111
+     },
+     "0.020": {
+      "threshold": 0.01759079284965992,
+      "actual_fpr": 0.024729761256707363,
+      "detection_rate": 0.21568627450980393,
+      "precision_at_base_rate": 0.0008714999456795082
+     },
+     "0.050": {
+      "threshold": 0.008275985717773438,
+      "actual_fpr": 0.05350338284470021,
+      "detection_rate": 0.27450980392156865,
+      "precision_at_base_rate": 0.0005128581491267155
+     },
+     "0.100": {
+      "threshold": 0.004041710868477821,
+      "actual_fpr": 0.10148534100629909,
+      "detection_rate": 0.39215686274509803,
+      "precision_at_base_rate": 0.00038630660401714256
+     }
+    }
+   },
+   "Shellcode": {
+    "test_only": {
+     "auroc": 0.6227752642730906,
+     "ci_low": 0.5838911615556833,
+     "ci_high": 0.6616593669904979,
+     "n_pos": 219,
+     "n_neg": 12859
+    },
+    "extended": {
+     "auroc": 0.6321027593242888,
+     "ci_low": 0.6053354535386364,
+     "ci_high": 0.6588700651099413,
+     "n_pos": 437,
+     "n_neg": 12859
+    },
+    "extended_vs_known": {
+     "auroc": 0.4551173346452787,
+     "ci_low": 0.43435674578751104,
+     "ci_high": 0.47587792350304636,
+     "n_pos": 437,
+     "n_neg": 24168
+    },
+    "sweep_extended": {
+     "0.001": {
+      "threshold": 0.12122583389282227,
+      "actual_fpr": 0.0014775643518158488,
+      "detection_rate": 0.002288329519450801,
+      "precision_at_base_rate": 0.00015486323549438865
+     },
+     "0.005": {
+      "threshold": 0.04789372533559799,
+      "actual_fpr": 0.005599191227933743,
+      "detection_rate": 0.002288329519450801,
+      "precision_at_base_rate": 4.087134633676137e-05
+     },
+     "0.010": {
+      "threshold": 0.024528158828616142,
+      "actual_fpr": 0.014309044249164009,
+      "detection_rate": 0.006864988558352402,
+      "precision_at_base_rate": 4.797906553115391e-05
+     },
+     "0.020": {
+      "threshold": 0.01759079284965992,
+      "actual_fpr": 0.024729761256707363,
+      "detection_rate": 0.013729977116704805,
+      "precision_at_base_rate": 5.552252490415596e-05
+     },
+     "0.050": {
+      "threshold": 0.008275985717773438,
+      "actual_fpr": 0.05350338284470021,
+      "detection_rate": 0.036613272311212815,
+      "precision_at_base_rate": 6.843385636547263e-05
+     },
+     "0.100": {
+      "threshold": 0.004041710868477821,
+      "actual_fpr": 0.10148534100629909,
+      "detection_rate": 0.08009153318077804,
+      "precision_at_base_rate": 7.892097598213746e-05
+     }
+    }
+   }
+  }
+ },
+ "recon_error_mean": {
+  "benign_test": 0.004108056891709566,
+  "Worms": 0.27730128169059753,
+  "Shellcode": 0.002385862870141864
+ },
+ "threshold": 0.008275985717773438,
+ "checkpoint": "best.pt",
+ "head_combination": null
+}

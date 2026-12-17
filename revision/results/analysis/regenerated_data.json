@@ -1,0 +1,98 @@
+{
+ "UNSW-NB15": {
+  "date": "2026-12-16",
+  "directory": "revision\\data\\UNSW-NB15",
+  "arrays": {
+   "X_train": {
+    "shape": [
+     113921,
+     42
+    ],
+    "sha256": "6a38c64549c8b25908915415dfd6e31ce323aa415163599679e4a2789f895d6f"
+   },
+   "y_train": {
+    "shape": [
+     113921
+    ],
+    "sha256": "3e9dff9caf3fe4d58010e540796f50aee94a1a5f24fe8385b93649a9b0c2325a"
+   },
+   "X_val": {
+    "shape": [
+     24412,
+     42
+    ],
+    "sha256": "2ff3ec9a52aa778f68f28572b28c16278b596e4006101c3e4977bc82bf17ff63"
+   },
+   "y_val": {
+    "shape": [
+     24412
+    ],
+    "sha256": "a72d6d4e4108616fc7f7c582203a1110957461f50a3600e91da5e4c53fcdaa8d"
+   },
+   "X_test": {
+    "shape": [
+     24412,
+     42
+    ],
+    "sha256": "40efb0d8d2ee0c86930b3d09144a3c8ec82333911718fe5bbfd2464c2b1aafe4"
+   },
+   "y_test": {
+    "shape": [
+     24412
+    ],
+    "sha256": "43bc2df26234b76495d94483a8b5749ae0186c9cca40ee039e9f3386f518d735"
+   }
+  },
+  "report_equals_raw_check": true,
+  "shapes_equal_raw_check": true,
+  "raw_files_equal_raw_check": true
+ },
+ "CICIDS2017": {
+  "date": "2026-12-16",
+  "directory": "revision\\data\\CICIDS2017_smote3",
+  "arrays": {
+   "X_train": {
+    "shape": [
+     1821765,
+     70
+    ],
+    "sha256": "d044a8deac7e1711ed18a4850a9c3d73756be6cba88c341f802bea4a30182aca"
+   },
+   "y_train": {
+    "shape": [
+     1821765
+    ],
+    "sha256": "9fb5e9e36be51d13a27fbdfb99714ef150176d2f564289c4ea3a5bfde1ce1fbf"
+   },
+   "X_val": {
+    "shape": [
+     378354,
+     70
+    ],
+    "sha256": "db9e1ef4a1bce4991520fbfebf4d41d45fdabe781439339a5f2eaaf3ee35cdc8"
+   },
+   "y_val": {
+    "shape": [
+     378354
+    ],
+    "sha256": "edfc45b388d24fad8272cf1ea20a998ee073412637787e0f1c9fb721bda5daa2"
+   },
+   "X_test": {
+    "shape": [
+     378355,
+     70
+    ],
+    "sha256": "cec2aa2ed413b4c5e7eb25f54c2e3af9d7a61c4ce7e0cf7b23fb7e227bf6a99e"
+   },
+   "y_test": {
+    "shape": [
+     378355
+    ],
+    "sha256": "faf488127780af799f39129fac30bf92ff0722e890275bd022fd9f4ea18c2ffc"
+   }
+  },
+  "report_equals_raw_check": true,
+  "shapes_equal_raw_check": true,
+  "raw_files_equal_raw_check": true
+ }
+}

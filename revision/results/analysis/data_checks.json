@@ -1,0 +1,106 @@
+{
+ "CICIDS2017": {
+  "train_real": 1765653,
+  "train_stored": 1821765,
+  "val": 378354,
+  "test": 378355,
+  "identical_train_val": {
+   "rows": 5095,
+   "same_label": 4950,
+   "different_label": 145,
+   "of": 378354
+  },
+  "identical_train_test": {
+   "rows": 5044,
+   "same_label": 4882,
+   "different_label": 162,
+   "of": 378355
+  },
+  "identical_val_test": {
+   "rows": 1152,
+   "same_label": 1119,
+   "different_label": 33,
+   "of": 378355
+  },
+  "numeric_columns": 70,
+  "share_at_column_max_median": 0.0010341782898451734,
+  "share_at_column_max_q90": 0.054073875217837325,
+  "share_at_column_min_median": 0.2841022556527245,
+  "max_abs_mean": 1.2315537938064844e-08,
+  "max_abs_std_minus_1": 1.0,
+  "class_totals": {
+   "BENIGN": 2096484,
+   "Bot": 1953,
+   "DDoS": 128016,
+   "DoS GoldenEye": 10286,
+   "DoS Hulk": 172849,
+   "DoS Slowhttptest": 5228,
+   "DoS slowloris": 5385,
+   "FTP-Patator": 5933,
+   "Heartbleed": 11,
+   "Infiltration": 36,
+   "PortScan": 90819,
+   "SSH-Patator": 3219,
+   "Web Attack \ufffd Brute Force": 1470,
+   "Web Attack \ufffd Sql Injection": 21,
+   "Web Attack \ufffd XSS": 652
+  },
+  "smallest_attack_classes": [
+   "Heartbleed",
+   "Web Attack \ufffd Sql Injection"
+  ],
+  "constant_after_clipping": [
+   "Fwd URG Flags",
+   "RST Flag Count",
+   "CWE Flag Count",
+   "ECE Flag Count"
+  ]
+ },
+ "UNSW-NB15": {
+  "train_real": 113921,
+  "train_stored": 113921,
+  "val": 24412,
+  "test": 24412,
+  "identical_train_val": {
+   "rows": 1652,
+   "same_label": 26,
+   "different_label": 1626,
+   "of": 24412
+  },
+  "identical_train_test": {
+   "rows": 1721,
+   "same_label": 30,
+   "different_label": 1691,
+   "of": 24412
+  },
+  "identical_val_test": {
+   "rows": 868,
+   "same_label": 24,
+   "different_label": 844,
+   "of": 24412
+  },
+  "numeric_columns": 39,
+  "share_at_column_max_median": 0.001035805514347662,
+  "share_at_column_max_q90": 0.21133241456799096,
+  "share_at_column_min_median": 0.29363330729189524,
+  "max_abs_mean": 1.89805013870739e-08,
+  "max_abs_std_minus_1": 4.8284408471488405e-08,
+  "class_totals": {
+   "Analysis": 2032,
+   "Backdoor": 1880,
+   "DoS": 5500,
+   "Exploits": 27434,
+   "Fuzzers": 20960,
+   "Generic": 7599,
+   "Normal": 85722,
+   "Reconnaissance": 9991,
+   "Shellcode": 1456,
+   "Worms": 171
+  },
+  "smallest_attack_classes": [
+   "Worms",
+   "Shellcode"
+  ],
+  "constant_after_clipping": []
+ }
+}

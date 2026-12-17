@@ -1,0 +1,44 @@
+{
+ "hits": [],
+ "length_distribution": {
+  "le12": 112,
+  "mid": 311,
+  "gt35": 0,
+  "mean": 16.9,
+  "sentences": 423
+ },
+ "repeated_openings": [
+  [
+   "table r",
+   9
+  ],
+  [
+   "the reconstruction",
+   5
+  ],
+  [
+   "the original",
+   5
+  ],
+  [
+   "the dense",
+   5
+  ],
+  [
+   "it is",
+   5
+  ],
+  [
+   "the mambahybrid",
+   5
+  ],
+  [
+   "the mamba",
+   4
+  ],
+  [
+   "on cicids2017",
+   4
+  ]
+ ]
+}

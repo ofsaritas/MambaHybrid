@@ -21,6 +21,13 @@ except ImportError:
     CUDA_KERNEL_AVAILABLE = False
 
 
+try:
+    from .triton_scan import triton_selective_scan
+    TRITON_SCAN_AVAILABLE = True
+except Exception:
+    TRITON_SCAN_AVAILABLE = False
+
+
 @torch.jit.script
 def _selective_scan_jit(
     dA: torch.Tensor,
@@ -38,6 +45,46 @@ def _selective_scan_jit(
         h = dA[:, i] * h + dB[:, i] * x_b[:, i].unsqueeze(-1)
         y[:, i] = (h * C_ssm[:, i].unsqueeze(1)).sum(-1)
     return y
+
+
+class SelectiveScanFn(torch.autograd.Function):
+    """Selective scan with an explicit reverse-scan backward pass.
+
+    h_t = a_t * h_{t-1} + u_t,  y_t = sum_n C_t[n] * h_t[n]
+
+    Same recurrence as `_selective_scan_jit` (forward values are identical),
+    but without per-step autograd indexing, which makes training ~50x faster.
+    """
+
+    @staticmethod
+    def forward(ctx, a, u, C):
+        B, L, D, N = a.shape
+        h = torch.zeros(B, D, N, dtype=a.dtype, device=a.device)
+        H = torch.empty_like(a)
+        for t in range(L):
+            h = torch.addcmul(u[:, t], a[:, t], h)
+            H[:, t] = h
+        y = torch.einsum('bldn,bln->bld', H, C)
+        ctx.save_for_backward(a, H, C)
+        return y
+
+    @staticmethod
+    def backward(ctx, gy):
+        a, H, C = ctx.saved_tensors
+        B, L, D, N = a.shape
+        dC = torch.einsum('bld,bldn->bln', gy, H)
+        da = torch.empty_like(a)
+        du = torch.empty_like(a)
+        carry = torch.zeros(B, D, N, dtype=a.dtype, device=a.device)
+        for t in range(L - 1, -1, -1):
+            g = torch.addcmul(carry, gy[:, t].unsqueeze(-1), C[:, t].unsqueeze(1))
+            du[:, t] = g
+            if t > 0:
+                da[:, t] = g * H[:, t - 1]
+            else:
+                da[:, t] = 0
+            carry = a[:, t] * g
+        return da, du, dC
 
 
 class _SelectiveSSM(nn.Module):
@@ -59,6 +106,15 @@ class _SelectiveSSM(nn.Module):
         )
         self.x_proj = nn.Linear(self.d_inner, self.dt_rank + d_state * 2, bias=False)
         self.dt_proj = nn.Linear(self.dt_rank, self.d_inner, bias=True)
+        # dt_proj initialisation identical to the official mamba_ssm.Mamba
+        # (dt_init="random", dt_scale=1, dt_min=1e-3, dt_max=0.1, floor=1e-4).
+        dt_init_std = self.dt_rank ** -0.5
+        nn.init.uniform_(self.dt_proj.weight, -dt_init_std, dt_init_std)
+        dt0 = torch.exp(torch.rand(self.d_inner)
+                        * (math.log(0.1) - math.log(1e-3)) + math.log(1e-3)
+                        ).clamp(min=1e-4)
+        with torch.no_grad():
+            self.dt_proj.bias.copy_(dt0 + torch.log(-torch.expm1(-dt0)))
         A_init = torch.arange(1, d_state + 1, dtype=torch.float32).unsqueeze(0).expand(self.d_inner, -1)
         self.A_log = nn.Parameter(torch.log(A_init))
         self.D = nn.Parameter(torch.ones(self.d_inner))
@@ -75,9 +131,21 @@ class _SelectiveSSM(nn.Module):
             [self.dt_rank, self.d_state, self.d_state], dim=-1)
         dt = F.softplus(self.dt_proj(dt))
         A = -torch.exp(self.A_log.float())
+        if (TRITON_SCAN_AVAILABLE and x_b.is_cuda
+                and not getattr(self, 'use_reference_scan', False)
+                and not getattr(self, 'use_torch_scan', False)):
+            y = triton_selective_scan(dt, x_b.float(), B_ssm.float(),
+                                      C_ssm.float(), A)
+            y = y.to(x_b.dtype) + x_b * self.D
+            y = y * F.silu(z)
+            return self.out_proj(y)
         dA = torch.exp(torch.einsum('bld,dn->bldn', dt, A))
-        dB = torch.einsum('bld,bln->bldn', dt, B_ssm.float())
-        y = _selective_scan_jit(dA, dB, x_b.float(), C_ssm.float(), self.D)
+        if getattr(self, 'use_reference_scan', False):
+            dB = torch.einsum('bld,bln->bldn', dt, B_ssm.float())
+            y = _selective_scan_jit(dA, dB, x_b.float(), C_ssm.float(), self.D)
+        else:
+            u = torch.einsum('bld,bln->bldn', dt * x_b.float(), B_ssm.float())
+            y = SelectiveScanFn.apply(dA, u, C_ssm.float())
         y = y.to(x_b.dtype) + x_b * self.D
         y = y * F.silu(z)
         return self.out_proj(y)

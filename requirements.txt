@@ -10,3 +10,5 @@ psutil>=5.9
 torch>=2.1
 imbalanced-learn>=0.11
 xgboost>=2.0
+triton>=3.0; platform_system == "Linux"
+triton-windows>=3.1; platform_system == "Windows"

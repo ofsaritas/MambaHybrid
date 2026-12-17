@@ -1,0 +1,74 @@
+{
+ "UNSW-NB15": {
+  "before_clipping": {
+   "train_val": {
+    "distinct": 1168,
+    "rows": 1626,
+    "same_label": 0
+   },
+   "train_test": {
+    "distinct": 1238,
+    "rows": 1691,
+    "same_label": 0
+   },
+   "val_test": {
+    "distinct": 637,
+    "rows": 844,
+    "same_label": 0
+   }
+  },
+  "after_clipping": {
+   "train_val": {
+    "distinct": 1174,
+    "rows": 1643,
+    "same_label": 17
+   },
+   "train_test": {
+    "distinct": 1248,
+    "rows": 1712,
+    "same_label": 21
+   },
+   "val_test": {
+    "distinct": 642,
+    "rows": 861,
+    "same_label": 17
+   }
+  }
+ },
+ "CICIDS2017": {
+  "before_clipping": {
+   "train_val": {
+    "distinct": 137,
+    "rows": 137,
+    "same_label": 0
+   },
+   "train_test": {
+    "distinct": 161,
+    "rows": 161,
+    "same_label": 0
+   },
+   "val_test": {
+    "distinct": 30,
+    "rows": 30,
+    "same_label": 0
+   }
+  },
+  "after_clipping": {
+   "train_val": {
+    "distinct": 270,
+    "rows": 319,
+    "same_label": 182
+   },
+   "train_test": {
+    "distinct": 276,
+    "rows": 310,
+    "same_label": 149
+   },
+   "val_test": {
+    "distinct": 76,
+    "rows": 106,
+    "same_label": 75
+   }
+  }
+ }
+}

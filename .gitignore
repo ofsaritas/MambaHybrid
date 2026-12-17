@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+
+# Jupyter / IDE
+.ipynb_checkpoints/
+.idea/
+.vscode/
+*.swp
+
+# Data (raw and processed arrays are large; download separately)
+data/raw/
+data/processed/
+dataset/
+*.npy
+*.joblib
+!results/**/*.json
+
+# Training run dumps (weights for paper models live under weights/)
+outputs/
+outputs_smote/
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,124 @@
+{
+ "kitsune_ndss": {
+  "title": "Kitsune: An Ensemble of Autoencoders for Online Network Intrusion Detection",
+  "authors": [
+   "Mirsky, Yisroel",
+   "Doitshman, Tomer",
+   "Elovici, Yuval",
+   "Shabtai, Asaf"
+  ],
+  "container": "Proceedings 2018 Network and Distributed System Security Symposium",
+  "year": 2018,
+  "volume": null,
+  "issue": null,
+  "pages": null,
+  "publisher": "Internet Society",
+  "doi": "10.14722/ndss.2018.23204"
+ },
+ "isolation_forest": {
+  "title": "Isolation Forest",
+  "authors": [
+   "Liu, Fei Tony",
+   "Ting, Kai Ming",
+   "Zhou, Zhi-Hua"
+  ],
+  "container": "2008 Eighth IEEE International Conference on Data Mining",
+  "year": 2008,
+  "volume": null,
+  "issue": null,
+  "pages": "413-422",
+  "publisher": "IEEE",
+  "doi": "10.1109/icdm.2008.17"
+ },
+ "xgboost": {
+  "title": "XGBoost",
+  "authors": [
+   "Chen, Tianqi",
+   "Guestrin, Carlos"
+  ],
+  "container": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+  "year": 2016,
+  "volume": null,
+  "issue": null,
+  "pages": "785-794",
+  "publisher": "ACM",
+  "doi": "10.1145/2939672.2939785"
+ },
+ "delong": {
+  "title": "Comparing the Areas under Two or More Correlated Receiver Operating Characteristic Curves: A Nonparametric Approach",
+  "authors": [
+   "DeLong, Elizabeth R.",
+   "DeLong, David M.",
+   "Clarke-Pearson, Daniel L."
+  ],
+  "container": "Biometrics",
+  "year": 1988,
+  "volume": "44",
+  "issue": "3",
+  "pages": "837",
+  "publisher": "JSTOR",
+  "doi": "10.2307/2531595"
+ },
+ "triton": {
+  "title": "Triton: an intermediate language and compiler for tiled neural network computations",
+  "authors": [
+   "Tillet, Philippe",
+   "Kung, H. T.",
+   "Cox, David"
+  ],
+  "container": "Proceedings of the 3rd ACM SIGPLAN International Workshop on Machine Learning and Programming Languages",
+  "year": 2019,
+  "volume": null,
+  "issue": null,
+  "pages": "10-19",
+  "publisher": "ACM",
+  "doi": "10.1145/3315508.3329973"
+ },
+ "msp_hendrycks": {
+  "title": "A Baseline for Detecting Misclassified and Out-of-Distribution Examples in Neural Networks",
+  "authors": [
+   "Dan Hendrycks",
+   "Kevin Gimpel"
+  ],
+  "published": "2016-10-07",
+  "journal_ref": "International Conference on Learning Representations 2017",
+  "comment": "Published as a conference paper at ICLR 2017. 1 Figure in 1 Appendix. Minor changes from the previous version",
+  "arxiv": "1610.02136"
+ },
+ "energy_ood": {
+  "title": "Energy-based Out-of-distribution Detection",
+  "authors": [
+   "Weitang Liu",
+   "Xiaoyun Wang",
+   "John D. Owens",
+   "Yixuan Li"
+  ],
+  "published": "2020-10-08",
+  "journal_ref": null,
+  "comment": null,
+  "arxiv": "2010.03759"
+ },
+ "s4": {
+  "title": "Efficiently Modeling Long Sequences with Structured State Spaces",
+  "authors": [
+   "Albert Gu",
+   "Karan Goel",
+   "Christopher Ré"
+  ],
+  "published": "2021-10-31",
+  "journal_ref": null,
+  "comment": "ICLR 2022 (Outstanding Paper HM)",
+  "arxiv": "2111.00396"
+ },
+ "adamw": {
+  "title": "Decoupled Weight Decay Regularization",
+  "authors": [
+   "Ilya Loshchilov",
+   "Frank Hutter"
+  ],
+  "published": "2017-11-14",
+  "journal_ref": null,
+  "comment": "Published as a conference paper at ICLR 2019",
+  "arxiv": "1711.05101"
+ }
+}
