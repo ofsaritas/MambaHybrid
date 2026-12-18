@@ -90,7 +90,7 @@ def auroc_table(name, cfgs, key, caption, label):
             stats_.append(C.ms(v) if len(v) else None)
         best = max((s[0] for s in stats_ if s), default=None)
         for (m, _), s in zip(METHODS, stats_):
-            table[m].append(None if s is None else cell(*s, bold=(abs(s[0] - best) < 5e-4)))
+            table[m].append(None if s is None else cell(*s, bold=(round(s[0], 3) == round(best, 3))))
     head1 = ' & '.join(f'\\multicolumn{{{len(R[k]["cfg"]["holdout"])}}}{{c}}{{{CFG_LABEL[k]}}}'
                        for k in cfgs if R[k]['joint'])
     head2 = ' & '.join(SHORT[c] for k, c in cols)
@@ -289,6 +289,10 @@ def fpr_table():
                 if R[k]['joint']:
                     best = max(best, float(np.mean(sweep_vals(k, 'reconstruction', c, f, 'precision_at_base_rate'))))
     mac('maxprecision', f'{100 * best:.1f}')
+    mac('fprtarget-low', f'{100 * float(FPRS[0]):.1f}')
+    for _f in ('0.001', '0.010'):
+        _v = [e['zeroday']['reconstruction'][c]['sweep_extended'][_f]['actual_fpr'] for e in R['unsw']['joint'].values() for c in R['unsw']['cfg']['holdout']]
+        mac('fprreal-unsw-' + _f.replace('.', 'p'), f'{100 * np.mean(_v):.2f}')
     for k in ('v1', 'v2', 'unsw'):
         if not R[k]['joint']:
             continue
@@ -581,6 +585,15 @@ def equivalence():
         mac('legacy-v2-aurocdiff', sci(max(v['abs_diff'] for v in v2['zeroday_auroc_test_only'].values())))
         mac('legacy-v2-metricdiff', sci(max(v['abs_diff'] for v in v2['known_class_metrics'].values())))
         mac('legacy-v2-reconrel', sci(v2['recon_error']['benign_mean']['abs_diff']))
+        _be = [json.load(open(f))['best_epoch'] for dsn in ('CICIDS2017', 'UNSW-NB15') for f in (C.RUNS / dsn / ('ae_only')).glob('seed_*/metrics/run_summary.json')]
+        _er = [json.load(open(f))['epochs_run'] for dsn in ('CICIDS2017', 'UNSW-NB15') for f in (C.RUNS / dsn / ('ae_only')).glob('seed_*/metrics/run_summary.json')]
+        mac('ae-best-min', str(min(_be)))
+        mac('ae-best-max', str(max(_be)))
+        mac('ae-epoch-cap', str(max(_er)))
+        mac('dev-slowhttp', f"{DEV['CICIDS2017']['DoS Slowhttptest']['knn_auroc']:.3f}")
+        v1 = d['v1']
+        mac('legacy-v1-ps-stored', f"{v1['zeroday_auroc_test_only']['PortScan']['stored_official_kernel']:.3f}")
+        mac('legacy-v1-ps-ours', f"{v1['zeroday_auroc_test_only']['PortScan']['ours']:.3f}")
 
 
 if __name__ == '__main__':
